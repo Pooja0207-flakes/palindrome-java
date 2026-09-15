@@ -1,0 +1,91 @@
+Description
+                    
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The Animal Adoption Center is currently evaluating the financial impact of expensive medical care for adopted animals. As part of this, the management wants to review all vaccination records where the cost of the vaccine was significant — specifically, vaccines costing more than ₹500.
+This data will help the finance and medical teams assess which vaccines are contributing most to medical expenses and whether future budgeting needs to be adjusted.
+To assist in this evaluation, a query is needed to retrieve the Adoption ID, Species, Vaccine Name, and Vaccine Cost — but only for those vaccinations where the cost exceeded ₹500.
+
+
+
+
+
+
+
+
+
+
+
+The result should have the following columns:
+
+    
+        
+            
+                  adoption_id  
+            
+            
+                 species  
+            
+            
+                 vaccine_name  
+            
+             vaccine_cost  
+                
+            
+        
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+adoption_id - unique id of the animal adoptions.species - species type of the animalvaccine_name - name of the administered vaccinevaccine_cost - cost incurred for the vaccinationSort results by vaccine_cost in descending order.
+Rules: 
+Include only those animals that were vaccinations costing more than ₹500.
+Schema:
